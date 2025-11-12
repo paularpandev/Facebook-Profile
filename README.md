@@ -1,2 +1,2 @@
 # Facebook-Profile
-create react js using array of objects
+Create react using array of objects
